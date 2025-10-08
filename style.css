@@ -4,6 +4,7 @@
   flex-direction: row;
   align-items: center;
   padding: 15px;
+  color: black;
 }
 .box {
   display: flex;
